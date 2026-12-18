@@ -1,0 +1,19 @@
+{
+  "enableTerminalSandbox": true,
+  "toolPermission": "proceed-in-sandbox",
+  "permissions": {
+    "allow": [
+      "command(uv run python -m pytest)",
+      "command(uv run ruff check)",
+      "command(git status)",
+      "command(git diff)",
+      "command(git log)"
+    ],
+    "ask": [
+      "command(git push)"
+    ],
+    "deny": [
+      "command(rm -rf /)"
+    ]
+  }
+}
